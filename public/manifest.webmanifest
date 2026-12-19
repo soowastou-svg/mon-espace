@@ -1,0 +1,28 @@
+
+{
+  "id": "/mon-espace/",
+  "name": "SOW POULLO DJIERRY",
+  "short_name": "SOW POULLO",
+  "description": "Mon espace personnel d'organisation et de gestion.",
+  "lang": "fr",
+  "start_url": "/mon-espace/",
+  "scope": "/mon-espace/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f5f1e9",
+  "theme_color": "#f5f1e9",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
